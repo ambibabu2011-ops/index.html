@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BEST PU & DEGREE College | Chikkaballapur</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    :root {
+      --primary: #1e3a8a;
+      --secondary: #3b82f6;
+      --accent: #fbbf24;
+      --light: #f8fafc;
+      --dark: #1e293b;
+    }
+    html { scroll-behavior: smooth; }
+    body { background: var(--light); color: var(--dark); line-height: 1.6; }
+    .container { width: 90%; max-width: 1200px; margin: 0 auto; }
+    
+    /* Header */
+    header { background: var(--primary); color: white; padding: 1rem 0; position: sticky; top: 0; z-index: 100; }
+    .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+    .logo { font-size: 1.6rem; font-weight: 700; }
+    .logo span { color: var(--accent); }
+    nav ul { display: flex; list-style: none; gap: 1.2rem; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; font-weight: 500; }
+    nav a:hover { color: var(--accent); }
+    
+    /* Hero */
+    .hero { background: linear-gradient(rgba(30,58,138,0.9), rgba(59,130,246,0.8)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200') center/cover; color: white; text-align: center; padding: 5rem 1rem; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+    .btn { display: inline-block; background: var(--accent); color: var(--primary); padding: 0.8rem 1.8rem; border-radius: 5px; text-decoration: none; font-weight: 700; margin-top: 1rem; }
+    
+    /* Sections */
+    section { padding: 4rem 0; }
+    section:nth-child(even) { background: white; }
+    .title { text-align: center; margin-bottom: 2.5rem; }
+    .title h2 { font-size: 2rem; color: var(--primary); margin-bottom: 0.5rem; }
+    .title::after { content: ''; display: block; width: 80px; height: 4px; background: var(--accent); margin: 0.5rem auto 0; }
+    
+    /* Grid */
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; align-items: center; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+    
+    /* Cards */
+    .card { background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.08); }
+    .course-card { border-left: 4px solid var(--secondary); }
+    .course-card h3 { color: var(--primary); margin-bottom: 0.8rem; font-size: 1.3rem; }
+    .course-card h4 { color: var(--secondary); margin: 1rem 0 0.5rem; font-size: 1.1rem; }
+    .course-card ul { padding-left: 1.2rem; }
+    .course-card li { margin-bottom: 0.4rem; }
+    
+    /* Achievements */
+    .stats { background: var(--primary); color: white; }
+    .stat-item { text-align: center; }
+    .stat-item h3 { font-size: 2.5rem; color: var(--accent); }
+    
+    /* Gallery */
+    .gallery img { width: 100%; height: 220px; object-fit: cover; border-radius: 8px; transition: 0.3s; }
+    .gallery img:hover { transform: scale(1.03); }
+    
+    /* Contact */
+    .contact-form input, .contact-form textarea, .contact-form select {
+      width: 100%; padding: 0.8rem; margin-bottom: 1rem; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem;
+    }
+    .contact-form button { background: var(--primary); color: white; border: none; padding: 0.8rem 2rem; border-radius: 5px; cursor: pointer; font-weight: 600; }
+    .contact-form button:hover { background: var(--secondary); }
+    
+    footer { background: var(--dark); color: white; text-align: center; padding: 2rem 0; }
+    
+    @media (max-width: 768px) {
+      .nav { flex-direction: column; gap: 1rem; }
+      .hero h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="logo">BEST <span>College</span></div>
+      <nav>
+        <ul>
+          <li><a href="#about">College Details</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#academic">Academic</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#campus">Campus</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1>BEST PU & DEGREE College</h1>
+      <p>Building Excellence in Science & Technology | Chitradurga | Estd. 2001</p>
+      <a href="#courses" class="btn">Explore Courses</a>
+    </div>
+  </section>
+
+  <!-- 1. College Details -->
+  <section id="about">
+    <div class="container">
+      <div class="title"><h2>College Details</h2></div>
+      <div class="grid-2">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=600" alt="BEST College Building" style="width:100%; border-radius:10px;">
+        <div>
+          <h3>About BEST PU & DEGREE College</h3>
+          <p>BEST College is a premier institution in Chikkaballapur offering PUC and Degree programs. Affiliated to Karnataka PU Board and Bangalore North University with NAAC 'A' Grade accreditation.</p>
+          <br>
+          <p><strong>Vision:</strong> To be the best center for learning, creating leaders for tomorrow.</p>
+          <p><strong>Mission:</strong> Deliver value-based quality education with focus on employability and entrepreneurship.</p>
+          <br>
+          <p><strong>Quick Facts:</strong></p>
+          <ul>
+            <li>10+ Years of Academic Excellence</li>
+            <li>2500+ Students | 50+ Expert Faculty</li>
+            <li>State-of-the-art Labs & Digital Library</li>
+            <li>Placement Cell with 95% Record</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Course Details -->
+  <section id="courses">
+    <div class="container">
+      <div class="title"><h2>Course Details</h2></div>
+      
+      <h3 style="color:var(--primary); text-align:center; margin-bottom:1.5rem;">PUC Courses</h3>
+      <div class="grid-3">
+        <div class="card course-card">
+          <h3>PCMB</h3>
+          <p><strong>Physics, Chemistry, Mathematics, Biology</strong></p>
+          <ul>
+            <li>For NEET, AIIMS, Medical Entrance</li>
+            <li>Advanced Biology & Chemistry Labs</li>
+            <li>Career: MBBS, BDS, B.Pharm, B.Sc</li>
+            <li>Eligibility: 60% in SSLC Science+Math</li>
+          </ul>
+        </div>
+        <div class="card course-card">
+          <h3>PCMC</h3>
+          <p><strong>Physics, Chemistry, Mathematics, Computer Science</strong></p>
+          <ul>
+            <li>For JEE, KCET, Engineering</li>
+            <li>Programming: C++, Java, Python</li>
+            <li>Career: B.E/B.Tech, BCA, AI/ML</li>
+            <li>Eligibility: 60% in SSLC Science+Math</li>
+          </ul>
+        </div>
+        <div class="card course-card">
+          <h3>EBACs</h3>
+          <p><strong>Economics, Business Studies, Accountancy, Computer Science</strong></p>
+          <ul>
+            <li>For CA, CS, CMA, Management</li>
+            <li>Tally Prime & Advanced Excel</li>
+            <li>Career: B.Com, BBA, CA, Banking</li>
+            <li>Eligibility: SSLC Pass with 50%</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 style="color:var(--primary); text-align:center; margin:3rem 0 1.5rem;">DEGREE Courses</h3>
+      <div class="grid-3">
+        <div class="card course-card">
+          <h3>BCA</h3>
+          <p><strong>Bachelor of Computer Applications</strong></p>
+          <ul>
+            <li>3 Years | 6 Semesters</li>
+            <li>Subjects: Java, Python, Web Dev, DBMS, AI</li>
+            <li>Career: Software Developer, Data Analyst</li>
+            <li>Eligibility: PUC with 45% any stream</li>
+          </ul>
+        </div>
+        <div class="card course-card">
+          <h3>BCOM</h3>
+          <p><strong>Bachelor of Commerce</strong></p>
+          <ul>
+            <li>3 Years | 6 Semesters</li>
+            <li>Subjects: Accounting, Taxation, Finance, GST</li>
+            <li>Career: CA, CS, Banking, Audit</li>
+            <li>Eligibility: PUC Commerce or any stream 45%</li>
+          </ul>
+        </div>
+        <div class="card course-card">
+          <h3>BBA</h3>
+          <p><strong>Bachelor of Business Administration</strong></p>
+          <ul>
+            <li>3 Years | 6 Semesters</li>
+            <li>Subjects: Management, Marketing, HR, Finance</li>
+            <li>Career: Manager, Entrepreneur, MBA</li>
+            <li>Eligibility: PUC any stream with 45%</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Academic Details -->
+  <section id="academic">
+    <div class="container">
+      <div class="title"><h2>Academic Details</h2></div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Academic Approach</h3>
+          <ul>
+            <li>Outcome-based education with NEP 2020</li>
+            <li>Integrated coaching: CET/NEET/JEE/CA Foundation</li>
+            <li>Weekly tests + Parent-teacher meetings monthly</li>
+            <li>Industry visits, internships, live projects</li>
+            <li>Skill development: Communication, Aptitude</li>
+            <li>Digital learning via LMS + Recorded lectures</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Facilities</h3>
+          <ul>
+            <li>Advanced Physics, Chemistry, CS, Commerce Labs</li>
+            <li>Smart Classrooms & Language Lab</li>
+            <li>Auditorium, Seminar Halls, Conference Room</li>
+            <li>Sports Complex: Indoor & Outdoor</li>
+            <li>Hostels, Cafeteria, Transport, Health Centre</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Achievements -->
+  <section id="achievements" class="stats">
+    <div class="container">
+      <div class="title"><h2 style="color:white;">Achievements</h2></div>
+      <div class="grid-4">
+        <div class="stat-item">
+          <h3>99%</h3>
+          <p>PUC Results 2024</p>
+        </div>
+        <div class="stat-item">
+          <h3>152</h3>
+          <p>Distinctions 2024</p>
+        </div>
+        <div class="stat-item">
+          <h3>95%</h3>
+          <p>Degree Placement Rate</p>
+        </div>
+        <div class="stat-item">
+          <h3>20+</h3>
+          <p>University Ranks</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. College Campus -->
+  <section id="campus">
+    <div class="container">
+      <div class="title"><h2>College Campus</h2></div>
+      <div class="grid-3 gallery">
+        <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=500" alt="Academic Block">
+        <img src="https://images.unsplash.com/photo-1580582937952-4f2bdc5d4e8c?w=500" alt="Library">
+        <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=500" alt="Computer Lab">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500" alt="Sports Ground">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500" alt="Digital Classroom">
+        <img src="https://images.unsplash.com/photo-1519452575417-564c1401ecc0?w=500" alt="Auditorium">
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Contact Details -->
+  <section id="contact">
+    <div class="container">
+      <div class="title"><h2>Contact Details</h2></div>
+      <div class="grid-2">
+        <div>
+          <h3>Visit Us</h3>
+          <p><strong>Address:</strong> BEST PU & DEGREE College, Bangalore Road, Chikkaballapur, Karnataka - 577501</p><br>
+          <p><strong>Admission Helpline:</strong> +91 8194 123456</p><br>
+          <p><strong>Office:</strong> +91 8194 654321</p><br>
+          <p><strong>Email:</strong> admissions@bestcollegechikkaballapur.edu.in</p><br>
+          <p><strong>Working Hours:</strong> Monday to Saturday, 9:00 AM - 5:00 PM</p>
+        </div>
+        <div class="contact-form">
+          <h3>Admission Enquiry Form</h3>
+          <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <input type="text" name="name" placeholder="Student Name" required>
+            <input type="tel" name="phone" placeholder="Mobile Number" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <select name="course" required>
+              <option value="">Select Course Interested</option>
+              <option>PUC - PCMB</option>
+              <option>PUC - PCMC</option>
+              <option>PUC - EBACs</option>
+              <option>Degree - BCA</option>
+              <option>Degree - BCOM</option>
+              <option>Degree - BBA</option>
+            </select>
+            <textarea name="message" rows="3" placeholder="Any questions?"></textarea>
+            <button type="submit">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 BEST PU & DEGREE College, Chikkaballapur. All Rights Reserved.</p>
+      <p>Affiliated to Karnataka PU Board & Banglore North University | Recognized by Govt. of Karnataka</p>
+    </div>
+  </footer>
+</body>
+</html>
